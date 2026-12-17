@@ -1,0 +1,7 @@
+# Compiled simulation output
+/scaler_sim
+
+# Simulation waveform files
+*.vcd
+
+/src/scaler_sim
